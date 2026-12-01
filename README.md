@@ -2,7 +2,7 @@
 
 Project page for the paper *Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators* (under review, ACM HRI 2027).
 
-**Website:** https://supervise-intervene-improve.github.io/supervise-intervene-improve-webpage/
+**Website:** https://supervise-intervene-improve.github.io/
 **Code:** https://github.com/supervise-intervene-improve/Supervise-Intervene-Improve
 
 The site is plain HTML, CSS, and JavaScript with no runtime dependencies, analytics, cookies, or external fonts.
@@ -13,16 +13,16 @@ Requires Python 3.10 or newer.
 
 ```sh
 python scripts/build_site.py
-python scripts/serve_site.py --directory dist --base-path /supervise-intervene-improve-webpage/ --port 8001
+python scripts/serve_site.py --directory dist --port 8001
 ```
 
-Then open http://localhost:8001/supervise-intervene-improve-webpage/.
+Then open http://localhost:8001/.
 
 `build_site.py` checks every video against `assets/videos/manifest.json` (size and SHA-256) and copies only the files listed in `scripts/site-assets.json` into `dist/`.
 
 ## Deployment
 
-Pushing to `main` runs `.github/workflows/deploy-pages.yml`, which builds `dist/` and publishes it with GitHub Pages (source: GitHub Actions).
+Pushing to `main` runs `.github/workflows/deploy-pages.yml`, which builds `dist/` and publishes it with GitHub Pages (source: GitHub Actions). This repository is the organization site, so it is served at the root URL above; page assets use relative URLs and work at any path.
 
 ## Layout
 

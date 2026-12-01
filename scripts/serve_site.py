@@ -1,4 +1,4 @@
-"""Preview the static build under a repository subpath, including video byte ranges."""
+"""Preview the static build at the site root or a subpath, including video byte ranges."""
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
@@ -18,16 +18,17 @@ class ProjectHandler(SimpleHTTPRequestHandler):
 
     def serve_project(self, head=False):
         path = urlsplit(self.path).path
-        if path in {'/', self.project_base.rstrip('/')}:
-            self.send_response(302)
-            self.send_header('Location', self.project_base)
-            self.send_header('Content-Length', '0')
-            self.end_headers()
-            return
-        if not path.startswith(self.project_base):
-            self.send_error(404, 'Outside the configured repository subpath')
-            return
-        self.path = '/' + self.path[len(self.project_base):]
+        if self.project_base != '/':
+            if path in {'/', self.project_base.rstrip('/')}:
+                self.send_response(302)
+                self.send_header('Location', self.project_base)
+                self.send_header('Content-Length', '0')
+                self.end_headers()
+                return
+            if not path.startswith(self.project_base):
+                self.send_error(404, 'Outside the configured repository subpath')
+                return
+            self.path = '/' + self.path[len(self.project_base):]
         file = Path(self.translate_path(self.path))
         if file.suffix.lower() != '.mp4' or not file.is_file():
             return super().do_HEAD() if head else super().do_GET()
@@ -88,7 +89,7 @@ class ProjectHandler(SimpleHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--directory', default='dist')
-    parser.add_argument('--base-path', default='/supervise-intervene-improve-webpage/')
+    parser.add_argument('--base-path', default='/')
     parser.add_argument('--port', type=int, default=8001)
     args = parser.parse_args()
     directory = Path(args.directory).resolve()
@@ -96,7 +97,7 @@ def main():
         parser.error('Build the website before starting its preview.')
     base = '/' + args.base_path.strip('/') + '/'
     if base == '//':
-        parser.error('Use a nonempty project subpath.')
+        base = '/'
     def handler(*positional, **kwargs):
         return ProjectHandler(*positional, directory=str(directory), base_path=base, **kwargs)
     server = ThreadingHTTPServer(('127.0.0.1', args.port), handler)

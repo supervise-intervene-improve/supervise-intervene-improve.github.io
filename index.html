@@ -7,9 +7,9 @@
   <meta name="description" content="An anonymous research project on selective human intervention for multiple autonomous manipulators. Three independent studies examine supervision, corrective control, and fleet size, and an offline development evaluation examines learning from the collected corrections.">
   <meta name="author" content="Anonymous Authors">
   <meta name="referrer" content="no-referrer">
-  <title>Supervise, Intervene, Improve | Paper Submitted to ACM HRI 2027</title>
+  <title>Supervise, Intervene, Improve</title>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=20260919-3">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261201-1">
   <link rel="stylesheet" href="assets/css/demonstrations.css?v=20260919-2">
   <script src="assets/js/main.js?v=editorial-2" defer></script>
   <script src="assets/js/demonstrations.js?v=pages-2" defer></script>
@@ -25,8 +25,6 @@
 
   <header class="hero container">
     <h1><span class="title-lead">Supervise, Intervene, Improve:</span><span class="title-detail">Interface Design for Human Oversight of<br class="desktop-break"> Multiple Autonomous Robot Manipulators</span></h1>
-    <p class="authors">Anonymous Authors</p>
-    <p class="submission">Paper Submitted to ACM HRI 2027</p>
     <!-- RESOURCE URLS: set or remove an href to enable or disable a resource.
          main.js keeps a resource disabled when its href is missing. -->
     <div class="resource-links" id="resources" aria-label="Project resources">
@@ -49,11 +47,11 @@
         <p class="section-subtitle">One operator. Selective assistance. Multiple autonomous cells.</p>
       </header>
       <figure class="paper-figure">
-        <a class="figure-link" href="assets/images/workflow.webp" data-figure data-caption="Figure 1. Selective-intervention workflow linking scene inspection, corrective control, and intervention-data capture. Orange intervention segments are retained for offline policy updating. The base and improved policy scenes conceptually illustrate learning from corrections; all imagery and trajectories are illustrative. Source: Paper Fig. 1." aria-label="Enlarge Figure 1: selective-intervention workflow">
-          <img src="assets/images/workflow.webp" width="2272" height="1022" alt="Three-stage workflow: inspect cells with risk cues; prepare a controller and correct one paused cell; retain active correction segments for offline policy updating. Base and improved policy scenes are conceptual illustrations.">
+        <a class="figure-link" href="assets/images/workflow.webp?v=2" data-figure data-caption="Figure 1. Selective-intervention workflow. Operators inspect a cell (blue selection outline) using one of three supervision interfaces; green-to-red borders show ACC risk (vertical scale). An intervention request pauses only that cell for controller preparation. Human control begins after Ready, while other unpaused cells continue autonomously. Ghosted robot poses illustrate human-guided cup insertion. Orange intervention segments are retained for offline policy updating. The base and updated policy scenes conceptually illustrate learning from corrections; all imagery and trajectories are illustrative. Source: Paper Fig. 1." aria-label="Enlarge Figure 1: selective-intervention workflow">
+          <img src="assets/images/workflow.webp?v=2" width="2100" height="934" alt="Three-stage workflow. Supervise: a common overview of nine cells with green-to-red ACC risk borders and one selected cell, inspected through Desktop-RGB, VR-RGB, or VR-PointCloud. Intervene: Kinesthetic Teaching, Motion Controller, or FACTR takes over the paused cell through an autonomy, ready, and human-control transition, with ghosted poses showing a human-guided cup insertion. Improve: orange intervention segments enter a trajectory dataset and an offline policy update from a base policy to an updated policy. A stage bar runs inspect, request, prepare, ready, correct, evaluate.">
           <span class="figure-enlarge"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg>Enlarge figure</span>
         </a>
-        <figcaption><strong>Figure 1.</strong> Selective-intervention workflow linking scene inspection, corrective control, and intervention-data capture. Orange intervention segments are retained for offline policy updating. The base and improved policy scenes conceptually illustrate learning from corrections; all imagery and trajectories are illustrative. Source: Paper Fig. 1.</figcaption>
+        <figcaption><strong>Figure 1.</strong> Selective-intervention workflow. Operators inspect a cell (blue selection outline) using one of three supervision interfaces; green-to-red borders show ACC risk (vertical scale). An intervention request pauses only that cell for controller preparation. Human control begins after Ready, while other unpaused cells continue autonomously. Ghosted robot poses illustrate human-guided cup insertion. Orange intervention segments are retained for offline policy updating. The base and updated policy scenes conceptually illustrate learning from corrections; all imagery and trajectories are illustrative. Source: Paper Fig. 1.</figcaption>
       </figure>
     </section>
 

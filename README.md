@@ -1,6 +1,6 @@
 # Supervise, Intervene, Improve — Project Website
 
-Project page for the paper *Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators* (under review, ACM HRI 2027).
+Project page for the paper *Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators*.
 
 **Website:** https://supervise-intervene-improve.github.io/
 **Code:** https://github.com/supervise-intervene-improve/Supervise-Intervene-Improve

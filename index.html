@@ -9,7 +9,7 @@
   <meta name="referrer" content="no-referrer">
   <title>Supervise, Intervene, Improve</title>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261203-1">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261203-2">
   <link rel="stylesheet" href="assets/css/demonstrations.css?v=20260919-2">
   <script src="assets/js/main.js?v=editorial-2" defer></script>
   <script src="assets/js/demonstrations.js?v=pages-2" defer></script>
@@ -17,6 +17,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-paper" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5M9 12h6M9 16h6"/></symbol>
     <symbol id="icon-supplement" viewBox="0 0 24 24"><path d="M8 3h11v14H8zM5 7H3v14h12v-2M11 7h5M11 11h5"/></symbol>
     <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></symbol>
     <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></symbol>
@@ -29,6 +30,7 @@
     <!-- RESOURCE URLS: set or remove an href to enable or disable a resource.
          main.js keeps a resource disabled when its href is missing. -->
     <div class="resource-links" id="resources" aria-label="Project resources">
+      <a class="resource-button" data-resource="paper" href="https://arxiv.org/abs/2612.02316" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
       <a class="resource-button" data-resource="supplementary" href="assets/supplementary/supplementary.pdf"><svg class="icon" aria-hidden="true"><use href="#icon-supplement"/></svg>Supplementary</a>
       <a class="resource-button" data-resource="code" href="https://github.com/supervise-intervene-improve/Supervise-Intervene-Improve" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
     </div>
@@ -208,7 +210,6 @@
 
     <!-- Citation section intentionally omitted during anonymous review. -->
   </main>
-  <footer class="site-footer"><p>Anonymous project page.</p><nav class="footer-links" aria-label="Project resources"><a data-resource-mirror="supplementary">Supplementary</a> <a data-resource-mirror="code" target="_blank" rel="noopener noreferrer">Code</a></nav></footer>
 
 
   <template id="demo-content-template">

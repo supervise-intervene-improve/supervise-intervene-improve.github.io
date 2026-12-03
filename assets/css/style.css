@@ -132,11 +132,6 @@ figcaption strong { font-weight: 600; color: var(--body); }
 .learning-steps { margin: 20px 0 22px; padding-left: 22px; }
 .learning-steps li { padding-left: 4px; margin-top: 7px; }
 .learning-steps li::marker { color: var(--accent); font-size: 13px; font-weight: 600; }
-.site-footer { border-top: 1px solid var(--line); max-width: var(--width); margin-inline: auto; padding: 26px 24px 32px; display: flex; justify-content: space-between; gap: 16px; color: var(--muted); font-size: 12px; }
-.site-footer a { color: var(--muted); text-decoration: none; }
-.site-footer a:hover { text-decoration: underline; }
-.footer-links { display: flex; gap: 18px; }
-.site-footer a[aria-disabled="true"] { display: none; }
 .figure-dialog { padding: 0; width: min(1280px, 94vw); max-width: 94vw; max-height: 94dvh; border: 1px solid var(--line); border-radius: 6px; color: var(--body); background: #fff; }
 .figure-dialog[open] { display: flex; flex-direction: column; }
 .figure-dialog::backdrop { background: #19222bbf; }
@@ -213,7 +208,6 @@ body.dialog-open { overflow: hidden; }
   .learning-layout { grid-template-columns: 1fr; gap: 26px; }
   .learning-layout .paper-figure { max-width: 500px; margin-inline: auto; }
   .learning-copy { font-size: 15px; }
-  .site-footer { padding: 23px 22px 26px; font-size: 11px; }
   .dialog-header { padding: 8px 12px; gap: 8px; }
   .dialog-header h2 { font-size: 14px; }
   .dialog-actions { gap: 8px; font-size: 12px; }
@@ -232,7 +226,7 @@ body.dialog-open { overflow: hidden; }
   *, *::before, *::after { transition: none !important; }
 }
 @media print {
-  .resource-links, .figure-enlarge, .site-footer a, .figure-dialog, .skip-link { display: none !important; }
+  .resource-links, .figure-enlarge, .figure-dialog, .skip-link { display: none !important; }
   body { font-size: 11pt; }
   .hero { padding-block: 16px 26px; }
   h1 { font-size: 28pt; }
